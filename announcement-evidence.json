@@ -1,0 +1,40 @@
+{
+  "purpose": "Selected public LinkedIn metadata. The two December hashes use the decoded JSON-LD articleBody string encoded as UTF-8 without normalization. Null indicates no modification timestamp in the capture.",
+  "captures": [
+    {
+      "label": "september-chess",
+      "canonical_url": "https://www.linkedin.com/posts/denis-o-b61a379a_ai-seediq-checkmate-activity-7509474670924955648-Zjrk",
+      "datePublished": "2026-09-26T04:51:20.840Z",
+      "dateModified": null,
+      "access_2026_12_17": "post metadata readable"
+    },
+    {
+      "label": "endgames",
+      "canonical_url": "https://www.linkedin.com/posts/denis-o-b61a379a_seediq-intelligence-quantum-activity-7514933783029006336-7sG9",
+      "datePublished": "2026-10-11T06:23:54.590Z",
+      "dateModified": null,
+      "access_2026_12_17": "post metadata readable"
+    },
+    {
+      "label": "december-earlier",
+      "canonical_url": "https://www.linkedin.com/posts/denis-o-b61a379a_ai-quantum-activity-7539131608855920640-oFIt",
+      "datePublished": "2026-12-17T00:57:25.842Z",
+      "dateModified": null,
+      "articleBody_sha256": "b8a59f8309b60e5e6dd8e215794e7786b0ed4811d387a3e7955bf5c4124caa4c",
+      "zenodo_comment_utc": "2026-12-17T00:58:04.660Z",
+      "linked_record": "https://zenodo.org/records/25309463",
+      "access_2026_12_17": "sign-up redirect"
+    },
+    {
+      "label": "december-later",
+      "canonical_url": "https://www.linkedin.com/posts/denis-o-b61a379a_ai-quantum-activity-7539155849294811136-zIJP",
+      "datePublished": "2026-12-17T02:33:45.213Z",
+      "dateModified": null,
+      "activity_url": "https://www.linkedin.com/feed/update/urn:li:activity:7539155849294811136/",
+      "articleBody_sha256": "185ed04ccc01ff79712ddff41fb88f65fd80fb747740e94d0804a7eea596e7f5",
+      "zenodo_comment_utc": "2026-12-17T02:34:27.750Z",
+      "linked_record": "https://zenodo.org/records/25309463",
+      "access_2026_12_17": "post metadata readable"
+    }
+  ]
+}

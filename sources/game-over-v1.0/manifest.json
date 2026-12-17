@@ -1,0 +1,115 @@
+{
+  "doi": "10.5281/zenodo.25309463",
+  "version": "v1.0",
+  "url": "https://zenodo.org/doi/10.5281/zenodo.25309463",
+  "titles": [
+    {
+      "title": "Game Over: Seed IQ Enabled Higher-Order Intelligence That Reasons About and Governs Strategic Interaction"
+    },
+    {
+      "title": "Demonstrated Across 41 Research Cases in Game Theory — Computing Game-Theoretic Values and Optimal Strategies, and Designing the Interventions That Change Outcomes",
+      "titleType": "Subtitle"
+    },
+    {
+      "title": "The Game-Theoretic Value of Chess, Inverse Game Design, the Resolution of Moloch, and Quantum Coordination — Results Beyond the Reach of Mainstream AI and Classical Computation",
+      "titleType": "Subtitle"
+    }
+  ],
+  "created": "2026-12-17T00:04:50.000Z",
+  "rightsList": [
+    {
+      "rights": "All rights reserved"
+    },
+    {
+      "rights": "Copyright (C) 2026 AIX Global, Inc. and the Authors",
+      "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"
+    }
+  ],
+  "relatedIdentifiers": [
+    {
+      "relationType": "IsVersionOf",
+      "relatedIdentifier": "10.5281/zenodo.25309462",
+      "relatedIdentifierType": "DOI"
+    }
+  ],
+  "authors": [
+    "Denise Holt",
+    "Denis Ovseyenko"
+  ],
+  "metadata": "https://api.datacite.org/dois/10.5281/zenodo.25309463",
+  "record": "https://zenodo.org/records/25309463",
+  "pdf_md5": "acfddbd8f380ef00589b936f60baa4a4",
+  "pages": 65,
+  "extraction_sha256": "723ae109f401e43b9e915e7848137284ddec727ce3952c99b7afb0da08c135fe",
+  "page_sha256": {
+    "1": "18c3b98286a34121cd16ac29fb98084ffa4d18952d0f166a858df6970ea1d14a",
+    "2": "fc0a7b7645ccd4d2308c4420a66afb7632795560ce522c0e581b179a9bb15ca3",
+    "3": "3544fb69ebe5cdf7d6781483da07b6b1120398149bb6fccbf44cc9c57677fd3c",
+    "4": "86f732aa610229e8ceb44b2e12d915712560be72944e9d34dfd80cd63c4ec9d1",
+    "5": "12b7caa7af0e5a06c3800aa9f3cca0b93eaba7c2ec6838fce006eb769d88a2e1",
+    "6": "afe842721297ddfbc20342b1eecab1ca8303a86d4670089ab8d4ec15699c1390",
+    "7": "c93ee008003b04107d9de1fc6eb05ea939c9c83fa2bca74caf66aa16f82c0d77",
+    "8": "a2a2f05165842c5cf99741c65f2c7e8484eced54fe1a5915fe2d579ba601cc38",
+    "9": "cbf4862d1130b76da188211657153e660d60e7ae15ab537c730676dedc30f4f2",
+    "10": "f3c1284c7b5aa01e407a704391d62dce795e4506e8475eb095f2784d046b8d2b",
+    "11": "0d8f77d46ddad3c74cc730207180c692d74d872a776aea1a86eca3bf89f3fed0",
+    "12": "861efeb550128e1e2a2f35bad21d4331bde033b907b10c43a79ba4a35e31a3ff",
+    "13": "04d56670b336abb3fd8a33540d1edb5a472f545ec83b2962810348b4d2ef2697",
+    "14": "87e1beeb1c312acb666603da0f838177c6c56611559e0becc585ccd6e5d026ba",
+    "15": "29dbb35f3e7fee1be0c9d74360efe6274abe4a88b29d6f1b6e85728416d8f5ff",
+    "16": "1e4dac4a486e1b79d30aa640392229bcfa584c602a09e2b67962e338f3020e37",
+    "17": "1c7add5bcec86e05c27158a5ad0b9039e9a4f563e5d8b07dd0b23590f1009cf0",
+    "18": "4f93d34671f1f1cbe153295df0ca2d0927530206deb17dd74fc51e71834cbbe5",
+    "19": "6adb905eaafcb654626dece9177bd46772cd52590443677b233ec727843c183b",
+    "20": "3410ca4d8b366443f1e07f880ddcbd86f93670db8697b04807daa2cbfcdafe43",
+    "21": "ecab283a5b7f96ba97361192f32118d7bab0d2ffdd252580e0e9752bdb98c68b",
+    "22": "ed10fe16db126294d41a8c931114ed0e7ceb415dcf637b96f130074f0b326450",
+    "23": "4f1722a14f5f3a474c621bfb76a8d092247fc5b88bb4e531d0ecb477c5476cf9",
+    "24": "1c79c0709d12d150a80882e621997352b253574d44260522f15d87f1f9cdec5b",
+    "25": "a372faac7d9662fc74fdca0eef8372316ee01e8cbcda0f4a294a0ff352c3183e",
+    "26": "adc854b1d02fe28ee9be3057ea7d7a8abadb1a6dc222a81a8853a234bf03e2e1",
+    "27": "78f0fdd15fb338472c256a09808cd9e3d08bf1dc3a94cae70ec354dbe8522266",
+    "28": "0845cc48a2111f1e2571736438aeb9d67e17bda0cbf013ec0cdd61f6b8c6c3cb",
+    "29": "23762459df539340ba6783f8e90ceb22e07f620f3668da2056af8068e616b105",
+    "30": "4bbc9e8cdd7caeb54107d7d8c3dfac3fba1c538ee7fd2915b36dc0400465027a",
+    "31": "95990bd7e0cacc277210bf0102251589990fbfa82c6f3e7b36d4b7d0ccfa6885",
+    "32": "aa7c0cc63276ffa1a61420d92f5b29f4d582f66fcc59793c92343436bc031183",
+    "33": "f45c618c89b62ca565b0e09801e7b10ebc9d11cdaafd409538964c81df917689",
+    "34": "e97ee6e6e233a220a2a1903488683398c5ce7272e427fe114051840004c983b0",
+    "35": "ff3423241955eb176784691b83adf860296ca6dc68b6c81b13701ed8b7aef69a",
+    "36": "db0d793fc90bb3f95ea5a6a673da3e98450a1223aa09556d758c9e395d01ed31",
+    "37": "19061049758d3074b665b4dcc95d7ec137852d6efea2a90ab3929dbc1bd42ca5",
+    "38": "1436b17bf39c4139bf9632b63e2e1669ffe38bbfa63a71634a0bbe3aa4ef541a",
+    "39": "94eb315f8bcd9a687de1e539a6ac2d634f0edf5c6e892929deb81e6aee0392e5",
+    "40": "eb1e2c41c8b21c2c060dd372182547dda4f1f9737277c72a0b282e910543b21e",
+    "41": "74bddf1d89f33369bfeb7ae34780c1ebba44ad1cf85edcda1fb6546fa038f203",
+    "42": "23e5fe4c144ff93d2355786da710fa95a3975c6faaca0fd86ebc915a2ad6d66a",
+    "43": "c21ed15c3eba16376f8deb95cf84afb5363115d0caeab3ec1b6ef050da179e9c",
+    "44": "bec1d6287314299cd4cba0a47b9911b11c5fe09d2c42629e40bf52b99186df9b",
+    "45": "0e102739852ceb167e6b9038d47838970ad41f0d89cdcb614497f7803ffaeff2",
+    "46": "d31953b6fc3c26a87d6002f032b95b833484f9ec25437014671909121607c272",
+    "47": "6fe91eccac33a59235e989d7680b3c944c4554c65c9febf63ff67643c7bce45d",
+    "48": "462bcf27033c77b487db6114803c6340e626d278d26ec073494ce6f6a5e4eed2",
+    "49": "d4f93af6821008672262e5e57186cbab72255d80c3f54b8b39c05712116a2dd8",
+    "50": "51674b6ab3f81ce47e756820b1adef2aa774ffd5dbc7cdacdbabb7d8f63f9f2e",
+    "51": "eeb7338e7351ef9e550177acd76c3f7bc1ae69f91de1a9aa52d7366b6fd4a4c5",
+    "52": "d3bdf8a0a0e2807c0626aae2fee8d6a66a416074ddf36d3c13daeec68f5a99da",
+    "53": "d81e0a4726a8189f0e1fd37189e4bcca5d63a6247bf828a1fb5b6c84d91c27e3",
+    "54": "d5a25e59b955560f281945a31e8388583dee0651a57160bd9e0f57f1ac70eee2",
+    "55": "287c28f7d43a20b89be50e897bb6109abeb7b167af928f65e86753c109cac5b2",
+    "56": "889768dd47dbf32a04d643da3ee6ef365b22d273371e0f89d9915573f0bb2f29",
+    "57": "ad74405eabc28101a789672db01760b9147d5984064c639ac300922fb30fbb93",
+    "58": "45b0bebbda6e51d7d9942057df6c9ad7258f0213206268d20a367472116ce3f5",
+    "59": "1ba54a659c463aa6347f9944ecf0429631c7974bf6b8cb9e3b64466c043a4ebf",
+    "60": "4866bd8615b499512f7399fdcc433cbbf72d60197a57f75144a12342529e91a5",
+    "61": "5110d307d28bee5a28e7e6b922b01d739c57eb7c700f0780a296bb2215493b5b",
+    "62": "d9b0f05d8ebed3ef1bc7b054b411e0f1549d7a95671f1cefab9e090f75141370",
+    "63": "66cf75cc0a6d3334785a9f773db55fdcf8eb8484d34f86b33b83378a15e5c785",
+    "64": "c87a0bc527a27dc726e1fecebcf8704cc03d5f372618da6f449736d46b0ea649",
+    "65": "8ccfdbaab85739b9f62026c73e8ff12170136ec6be41a6007bb063657fbc9af4"
+  },
+  "pdf_file": "Seed_IQ_GameOver_v1.pdf",
+  "pdf_bytes": 6513816,
+  "pdf_sha256": "44f7ce043fbb47a358c7446434d345e42f70a212932a0bd7a637088a3bebc5ea",
+  "download": "https://zenodo.org/records/25309463/files/Seed_IQ_GameOver_v1.pdf?download=1"
+}

@@ -1,0 +1,10 @@
+*.pdf
+*.PDF
+*.sidecar
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.DS_Store
+.env*

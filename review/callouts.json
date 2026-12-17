@@ -1,0 +1,1198 @@
+{
+  "source_sha256": "44f7ce043fbb47a358c7446434d345e42f70a212932a0bd7a637088a3bebc5ea",
+  "entries": [
+    {
+      "number": 1,
+      "bibliography_page": 63,
+      "topic": "GFTQC",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.20585365",
+      "level": "DataCite record and author abstract",
+      "pages": [
+        10,
+        12,
+        56
+      ]
+    },
+    {
+      "number": 2,
+      "bibliography_page": 63,
+      "topic": "Hydrogen chain",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22134167",
+      "level": "DataCite record and author abstract",
+      "pages": [
+        10,
+        12,
+        56
+      ]
+    },
+    {
+      "number": 3,
+      "bibliography_page": 63,
+      "topic": "Quantum Cybernesis",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22901503",
+      "level": "DataCite record and author abstract",
+      "pages": [
+        9,
+        10,
+        49
+      ]
+    },
+    {
+      "number": 4,
+      "bibliography_page": 63,
+      "topic": "Financial risk",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22236207",
+      "level": "DataCite record and author abstract",
+      "pages": [
+        10,
+        12,
+        48
+      ]
+    },
+    {
+      "number": 5,
+      "bibliography_page": 63,
+      "topic": "Minimax",
+      "url": "https://doi.org/10.1007/BF01448847",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 6,
+      "bibliography_page": 63,
+      "topic": "Theory of Games",
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000006415046",
+      "level": "National Diet Library catalog",
+      "pages": []
+    },
+    {
+      "number": 7,
+      "bibliography_page": 63,
+      "topic": "Nash equilibrium",
+      "url": "https://doi.org/10.1073/pnas.36.1.48",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 8,
+      "bibliography_page": 63,
+      "topic": "Correlation",
+      "url": "https://doi.org/10.1016/0304-4068(74)90037-8",
+      "level": "Crossref and Elsevier metadata plus retrospective abstract",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "number": 9,
+      "bibliography_page": 63,
+      "topic": "Shapley value",
+      "url": "https://doi.org/10.1515/9781400881970-018",
+      "level": "Crossref metadata and publisher opening excerpt",
+      "pages": []
+    },
+    {
+      "number": 10,
+      "bibliography_page": 63,
+      "topic": "Stochastic games",
+      "url": "https://bpb-us-w2.wpmucdn.com/sites.umassd.edu/dist/1/1807/files/2026/02/Stochastic-games-Shapley.pdf#page=3",
+      "level": "Crossref and original Theorem 1",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "number": 11,
+      "bibliography_page": 63,
+      "topic": "Welfare",
+      "url": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/economicsofwelfa00pigouoft",
+      "level": "National Digital Library catalog",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "number": 12,
+      "bibliography_page": 63,
+      "topic": "Transportation",
+      "url": "https://cowles.yale.edu/sites/default/files/2022-08/r1964-67.pdf#page=58",
+      "level": "Yale Cowles publication list and synopsis",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "number": 13,
+      "bibliography_page": 63,
+      "topic": "Braess",
+      "url": "https://doi.org/10.1007/BF01918335",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 14,
+      "bibliography_page": 63,
+      "topic": "Worst-case equilibria",
+      "url": "https://doi.org/10.1007/3-540-49116-3_38",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 15,
+      "bibliography_page": 63,
+      "topic": "Selfish routing",
+      "url": "https://doi.org/10.1145/506147.506153",
+      "level": "Crossref metadata and article abstract",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "number": 16,
+      "bibliography_page": 63,
+      "topic": "Congestion",
+      "url": "https://doi.org/10.1007/BF01737559",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 17,
+      "bibliography_page": 63,
+      "topic": "Potential games",
+      "url": "https://doi.org/10.1006/game.1996.0044",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 18,
+      "bibliography_page": 63,
+      "topic": "Stable matching",
+      "url": "https://esp.mit.edu/download/4ce4c7f2-a91e-40b5-bda9-abbc2fb96729/M16662_Gale-CollegeAdmissionsStability-1962.pdf",
+      "level": "Original article, Theorems 1 and 2 and discussion",
+      "pages": []
+    },
+    {
+      "number": 19,
+      "bibliography_page": 63,
+      "topic": "Auctions",
+      "url": "https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2017/08/vickrey_1961.pdf#page=14",
+      "level": "Crossref and article scan pp. 20–21 via OCR",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "number": 20,
+      "bibliography_page": 63,
+      "topic": "Animal conflict",
+      "url": "https://doi.org/10.1038/246015a0",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 21,
+      "bibliography_page": 63,
+      "topic": "Global games",
+      "url": "https://ideas.repec.org/a/ecm/emetrp/v61y1993i5p989-1018.html",
+      "level": "Crossref metadata and indexed abstract",
+      "pages": []
+    },
+    {
+      "number": 22,
+      "bibliography_page": 63,
+      "topic": "Signaling",
+      "url": "https://doi.org/10.2307/1882010",
+      "level": "Crossref metadata",
+      "pages": []
+    },
+    {
+      "number": 23,
+      "bibliography_page": 63,
+      "topic": "Bargaining",
+      "url": "https://jmvidal.cse.sc.edu/lib/rubinstein82a.html",
+      "level": "Crossref, RePEc and university abstract reproduction",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "number": 24,
+      "bibliography_page": 64,
+      "topic": "Bandits",
+      "url": "https://academic.oup.com/jrsssb/article/41/2/148/7027626",
+      "level": "Oxford publisher summary and adjacent discussion metadata",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "number": 25,
+      "bibliography_page": 64,
+      "topic": "Voting",
+      "url": "https://www.eecs.harvard.edu/cs286r/courses/fall11/papers/Gibbard73.pdf#page=2",
+      "level": "Crossref and original opening statement p. 587",
+      "pages": []
+    },
+    {
+      "number": 26,
+      "bibliography_page": 64,
+      "topic": "CHSH",
+      "url": "https://doi.org/10.1103/PhysRevLett.23.880",
+      "level": "Crossref and APS abstract excerpt",
+      "pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "number": 27,
+      "bibliography_page": 64,
+      "topic": "Tsirelson bound",
+      "url": "https://link.springer.com/article/10.1007/BF00417500",
+      "level": "Publisher abstract and metadata",
+      "pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "number": 28,
+      "bibliography_page": 64,
+      "topic": "GHZ",
+      "url": "https://doi.org/10.1007/978-94-017-0849-4_10",
+      "level": "Crossref chapter, Springer book and author abstract",
+      "pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "number": 29,
+      "bibliography_page": 64,
+      "topic": "Quantum strategies",
+      "url": "https://arxiv.org/abs/quant-ph/9806088",
+      "level": "Author abstract and Crossref",
+      "pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "number": 30,
+      "bibliography_page": 64,
+      "topic": "Nonlocal strategies",
+      "url": "https://arxiv.org/pdf/quant-ph/0404076",
+      "level": "Author PDF passages and Crossref",
+      "pages": [
+        6,
+        22,
+        27,
+        27
+      ]
+    },
+    {
+      "number": 31,
+      "bibliography_page": 64,
+      "topic": "Chess journalism",
+      "url": "https://thecurrency.news/articles/240650/ai-has-cracked-the-most-diabolical-problems-in-math-why-cant-it-solve-chess/",
+      "level": "Syndicated headline, byline and excerpt",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "number": 32,
+      "bibliography_page": 64,
+      "topic": "Deep Blue",
+      "url": "https://www.ibm.com/history/deep-blue",
+      "level": "First-party historical passage",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "number": 33,
+      "bibliography_page": 64,
+      "topic": "Chess editorial",
+      "url": "https://doi.org/10.1177/13896911251320705",
+      "level": "Crossref metadata and EBSCO abstract",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "number": 34,
+      "bibliography_page": 64,
+      "topic": "MIT notes",
+      "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_yildiz-lecture-notes.pdf",
+      "level": "Embedded link opened, title page and text checked",
+      "pages": [
+        6,
+        32
+      ]
+    },
+    {
+      "number": 35,
+      "bibliography_page": 64,
+      "topic": "Public goods",
+      "url": "https://doi.org/10.1515/9780691213255-004",
+      "level": "Crossref chapter and Caltech author record",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "number": 36,
+      "bibliography_page": 64,
+      "topic": "Mermin game",
+      "url": "https://www.rintonpress.com/xqic5/qic-5-7/538-550.pdf",
+      "level": "Publisher first page and author PDF passages",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "number": 37,
+      "bibliography_page": 64,
+      "topic": "Limit hold’em",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25574016/",
+      "level": "PubMed abstract",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "number": 38,
+      "bibliography_page": 64,
+      "topic": "Checkers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17641166/",
+      "level": "PubMed abstract",
+      "pages": [
+        5,
+        14,
+        14,
+        52
+      ]
+    },
+    {
+      "number": 39,
+      "bibliography_page": 64,
+      "topic": "Diplomacy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36413172/",
+      "level": "PubMed abstract",
+      "pages": [
+        52
+      ]
+    },
+    {
+      "number": 40,
+      "bibliography_page": 64,
+      "topic": "Student of Games",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37967182/",
+      "level": "PubMed abstract",
+      "pages": [
+        52
+      ]
+    },
+    {
+      "number": 41,
+      "bibliography_page": 64,
+      "topic": "Algorithm discovery",
+      "url": "https://arxiv.org/abs/2602.16928v3",
+      "level": "Author abstract and history",
+      "pages": []
+    },
+    {
+      "number": 42,
+      "bibliography_page": 64,
+      "topic": "Schedules",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38784/42746",
+      "level": "Proceedings abstract and Crossref",
+      "pages": []
+    },
+    {
+      "number": 43,
+      "bibliography_page": 64,
+      "topic": "CoopEval",
+      "url": "https://proceedings.mlr.press/v306/tewolde26a.html",
+      "level": "Proceedings abstract and metadata",
+      "pages": [
+        24,
+        52
+      ]
+    },
+    {
+      "number": 44,
+      "bibliography_page": 64,
+      "topic": "Self-interest",
+      "url": "https://www.ijcai.org/proceedings/2025/0033.pdf",
+      "level": "Proceedings abstract and paper passages",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "number": 45,
+      "bibliography_page": 64,
+      "topic": "Auction design",
+      "url": "https://arxiv.org/abs/2602.09455v2",
+      "level": "Author abstracts and revision history",
+      "pages": [
+        52
+      ]
+    },
+    {
+      "number": 46,
+      "bibliography_page": 64,
+      "topic": "TMGBench",
+      "url": "https://arxiv.org/abs/2410.10479v2",
+      "level": "Author records v1 and v2",
+      "pages": []
+    },
+    {
+      "number": 47,
+      "bibliography_page": 65,
+      "topic": "Concordia",
+      "url": "https://papers.nips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html",
+      "level": "Proceedings entry and arXiv abstract",
+      "pages": [
+        24,
+        52
+      ]
+    },
+    {
+      "number": 48,
+      "bibliography_page": 65,
+      "topic": "Multiple access",
+      "url": "https://journals.aps.org/pra/abstract/10.1103/b4q8-bzcq",
+      "level": "APS abstract and Crossref record",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "number": 49,
+      "bibliography_page": 65,
+      "topic": "One-bit communication",
+      "url": "https://www.nature.com/articles/s41534-024-00874-1",
+      "level": "Publisher article passage and Crossref metadata",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "number": 50,
+      "bibliography_page": 65,
+      "topic": "MuZero",
+      "url": "https://www.nature.com/articles/s41586-020-03051-4",
+      "level": "Nature abstract and Crossref metadata",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "number": 51,
+      "bibliography_page": 65,
+      "topic": "AlphaEvolve",
+      "url": "https://arxiv.org/abs/2506.13131",
+      "level": "Author preprint abstract",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "number": 52,
+      "bibliography_page": 65,
+      "topic": "Dream-RSI",
+      "url": "https://arxiv.org/abs/2609.14858",
+      "level": "Author preprint abstract",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "number": 53,
+      "bibliography_page": 65,
+      "topic": "CFR",
+      "url": "https://proceedings.neurips.cc/paper/2007/file/08d98638c6fcd194a4b1e6992063e944-Paper.pdf",
+      "level": "Original proceedings PDF, Theorems 2–4",
+      "pages": [
+        6,
+        35,
+        52,
+        60
+      ]
+    },
+    {
+      "number": 54,
+      "bibliography_page": 65,
+      "topic": "Implementation",
+      "url": "https://doi.org/10.1111/1467-937X.00076",
+      "level": "Publisher abstract excerpt and Crossref metadata",
+      "pages": [
+        48,
+        62
+      ]
+    },
+    {
+      "number": 55,
+      "bibliography_page": 65,
+      "topic": "Sequential equilibrium",
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/sequential-equilibrium",
+      "level": "Author institution abstract and publication record",
+      "pages": [
+        35,
+        61
+      ]
+    },
+    {
+      "number": 56,
+      "bibliography_page": 65,
+      "topic": "Poker",
+      "url": "https://doi.org/10.1515/9781400881727-010",
+      "level": "Crossref chapter metadata and JSTOR volume contents",
+      "pages": [
+        34,
+        52
+      ]
+    },
+    {
+      "number": 57,
+      "bibliography_page": 65,
+      "topic": "Chess census",
+      "url": "https://github.com/tromp/ChessPositionRanking",
+      "level": "Primary repository results section",
+      "pages": [
+        5,
+        14
+      ]
+    },
+    {
+      "number": 58,
+      "bibliography_page": 65,
+      "topic": "TOP500",
+      "url": "https://www.top500.org/news/lineshine-debuts-no-1-top500-enters-new-global-exascale-era/",
+      "level": "TOP500 announcement passage",
+      "pages": [
+        5,
+        14
+      ]
+    },
+    {
+      "number": 59,
+      "bibliography_page": 65,
+      "topic": "Solution levels",
+      "url": "https://cris.maastrichtuniversity.nl/files/588458/guid-36b5cf0a-cf06-4602-afdb-1af04d65c23b-ASSET1.0.pdf#page=25",
+      "level": "Original thesis definitions preceding §1.6 and DOI metadata",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "number": 60,
+      "bibliography_page": 65,
+      "topic": "Stockfish",
+      "url": "https://official-stockfish.github.io/docs/stockfish-wiki/Stockfish-FAQ.html",
+      "level": "Official FAQ live text",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "number": 61,
+      "bibliography_page": 65,
+      "topic": "Generalized chess",
+      "url": "https://www.sciencedirect.com/science/article/pii/0097316581900169",
+      "level": "Publisher abstract and Crossref metadata",
+      "pages": [
+        5,
+        8
+      ]
+    },
+    {
+      "number": 62,
+      "bibliography_page": 65,
+      "topic": "Chess programming",
+      "url": "https://vision.unipv.it/IA1/ProgrammingaComputerforPlayingChess.pdf",
+      "level": "Archived article passage and Crossref metadata",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "number": 63,
+      "bibliography_page": 65,
+      "topic": "Nash complexity",
+      "url": "https://doi.org/10.1137/070699652",
+      "level": "Crossref journal abstract and author manuscript abstract",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "number": 64,
+      "bibliography_page": 65,
+      "topic": "PLS",
+      "url": "https://www.math.uwaterloo.ca/~cswamy/courses/co759/agt-material/fabrikantpt-plsstoc.pdf",
+      "level": "Proceedings text, Theorems 2–4 and DOI metadata",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "number": 65,
+      "bibliography_page": 65,
+      "topic": "MDPs",
+      "url": "https://doi.org/10.1287/moor.12.3.441",
+      "level": "Crossref journal abstract and MIT-hosted abstract",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "number": 66,
+      "bibliography_page": 65,
+      "topic": "Decentralized control",
+      "url": "https://cics.umass.edu/~immerman/pub/bgiz.pdf",
+      "level": "Author manuscript §§3–4, theorem 1 and conclusion plus Crossref metadata",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "number": 67,
+      "bibliography_page": 65,
+      "topic": "MIP*=RE",
+      "url": "https://arxiv.org/abs/2001.04383",
+      "level": "Preprint abstract and Crossref journal abstract",
+      "pages": [
+        8,
+        27
+      ]
+    },
+    {
+      "number": 68,
+      "bibliography_page": 65,
+      "topic": "Clay claims",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.22179463",
+      "level": "DataCite record and author abstract",
+      "pages": [
+        56
+      ]
+    },
+    {
+      "number": 69,
+      "bibliography_page": 65,
+      "topic": "DQE",
+      "url": "-",
+      "level": "Unpublished, no inspectable match in title search",
+      "pages": [
+        12,
+        12,
+        56
+      ]
+    }
+  ],
+  "occurrences": [
+    [
+      2,
+      "[32]",
+      [
+        32
+      ]
+    ],
+    [
+      3,
+      "[31]",
+      [
+        31
+      ]
+    ],
+    [
+      5,
+      "[59]",
+      [
+        59
+      ]
+    ],
+    [
+      5,
+      "[60]",
+      [
+        60
+      ]
+    ],
+    [
+      5,
+      "[38]",
+      [
+        38
+      ]
+    ],
+    [
+      5,
+      "[57,58]",
+      [
+        57,
+        58
+      ]
+    ],
+    [
+      5,
+      "[61]",
+      [
+        61
+      ]
+    ],
+    [
+      6,
+      "[34]",
+      [
+        34
+      ]
+    ],
+    [
+      6,
+      "[30]",
+      [
+        30
+      ]
+    ],
+    [
+      6,
+      "[53]",
+      [
+        53
+      ]
+    ],
+    [
+      9,
+      "[3]",
+      [
+        3
+      ]
+    ],
+    [
+      10,
+      "[1–4]",
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      10,
+      "[50]",
+      [
+        50
+      ]
+    ],
+    [
+      10,
+      "[51]",
+      [
+        51
+      ]
+    ],
+    [
+      10,
+      "[52]",
+      [
+        52
+      ]
+    ],
+    [
+      12,
+      "[1]",
+      [
+        1
+      ]
+    ],
+    [
+      12,
+      "[2]",
+      [
+        2
+      ]
+    ],
+    [
+      12,
+      "[4]",
+      [
+        4
+      ]
+    ],
+    [
+      12,
+      "[69]",
+      [
+        69
+      ]
+    ],
+    [
+      12,
+      "[69]",
+      [
+        69
+      ]
+    ],
+    [
+      14,
+      "[57]",
+      [
+        57
+      ]
+    ],
+    [
+      14,
+      "[58]",
+      [
+        58
+      ]
+    ],
+    [
+      14,
+      "[62]",
+      [
+        62
+      ]
+    ],
+    [
+      14,
+      "[38]",
+      [
+        38
+      ]
+    ],
+    [
+      14,
+      "[37,38]",
+      [
+        37,
+        38
+      ]
+    ],
+    [
+      14,
+      "[33]",
+      [
+        33
+      ]
+    ],
+    [
+      21,
+      "[35]",
+      [
+        35
+      ]
+    ],
+    [
+      22,
+      "[11,12,15,26–30]",
+      [
+        11,
+        12,
+        15,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    ],
+    [
+      22,
+      "[44]",
+      [
+        44
+      ]
+    ],
+    [
+      22,
+      "[8]",
+      [
+        8
+      ]
+    ],
+    [
+      24,
+      "[43,47]",
+      [
+        43,
+        47
+      ]
+    ],
+    [
+      27,
+      "[67]",
+      [
+        67
+      ]
+    ],
+    [
+      27,
+      "[48]",
+      [
+        48
+      ]
+    ],
+    [
+      27,
+      "[49]",
+      [
+        49
+      ]
+    ],
+    [
+      27,
+      "[30]",
+      [
+        30
+      ]
+    ],
+    [
+      27,
+      "[26–30]",
+      [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    ],
+    [
+      29,
+      "[36]",
+      [
+        36
+      ]
+    ],
+    [
+      32,
+      "[34]",
+      [
+        34
+      ]
+    ],
+    [
+      34,
+      "[56]",
+      [
+        56
+      ]
+    ],
+    [
+      35,
+      "[53]",
+      [
+        53
+      ]
+    ],
+    [
+      35,
+      "[55]",
+      [
+        55
+      ]
+    ],
+    [
+      37,
+      "[19]",
+      [
+        19
+      ]
+    ],
+    [
+      40,
+      "[23]",
+      [
+        23
+      ]
+    ],
+    [
+      41,
+      "[10,24]",
+      [
+        10,
+        24
+      ]
+    ],
+    [
+      48,
+      "[54]",
+      [
+        54
+      ]
+    ],
+    [
+      48,
+      "[4]",
+      [
+        4
+      ]
+    ],
+    [
+      49,
+      "[3]",
+      [
+        3
+      ]
+    ],
+    [
+      52,
+      "[40]",
+      [
+        40
+      ]
+    ],
+    [
+      52,
+      "[53]",
+      [
+        53
+      ]
+    ],
+    [
+      52,
+      "[38]",
+      [
+        38
+      ]
+    ],
+    [
+      52,
+      "[56]",
+      [
+        56
+      ]
+    ],
+    [
+      52,
+      "[39]",
+      [
+        39
+      ]
+    ],
+    [
+      52,
+      "[43,47]",
+      [
+        43,
+        47
+      ]
+    ],
+    [
+      52,
+      "[45]",
+      [
+        45
+      ]
+    ],
+    [
+      56,
+      "[1,2]",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      56,
+      "[68]",
+      [
+        68
+      ]
+    ],
+    [
+      56,
+      "[69]",
+      [
+        69
+      ]
+    ],
+    [
+      60,
+      "[53]",
+      [
+        53
+      ]
+    ],
+    [
+      61,
+      "[55]",
+      [
+        55
+      ]
+    ],
+    [
+      62,
+      "[54]",
+      [
+        54
+      ]
+    ],
+    [
+      8,
+      "author-year",
+      [
+        61
+      ]
+    ],
+    [
+      8,
+      "author-year",
+      [
+        63
+      ]
+    ],
+    [
+      8,
+      "author-year",
+      [
+        64
+      ]
+    ],
+    [
+      8,
+      "author-year",
+      [
+        65
+      ]
+    ],
+    [
+      8,
+      "author-year",
+      [
+        66
+      ]
+    ],
+    [
+      8,
+      "author-year",
+      [
+        67
+      ]
+    ]
+  ],
+  "unlinked": [
+    5,
+    6,
+    7,
+    9,
+    13,
+    14,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    25,
+    41,
+    42,
+    46
+  ]
+}
