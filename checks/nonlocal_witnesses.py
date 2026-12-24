@@ -2,6 +2,9 @@
 Basis order is binary. Operations use only Gaussian integers before normalization.
 """
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from itertools import product
 
 

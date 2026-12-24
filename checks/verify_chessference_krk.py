@@ -1,5 +1,8 @@
 """Probe the public paper-v1 KRK sidecar without importing either project's code."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 import collections
 import hashlib
 import json

@@ -5,6 +5,9 @@ moving up. It is a standalone classical check; it uses no Seed IQ internals.
 Run without arguments for Fig. 9, or with --all-sizes for Fig. 10 as well.
 """
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 import argparse
 from collections import deque
 from itertools import permutations, product

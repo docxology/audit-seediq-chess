@@ -6,7 +6,8 @@
       "bibliography_page": 63,
       "topic": "GFTQC",
       "url": "https://api.datacite.org/dois/10.5281/zenodo.20585365",
-      "level": "DataCite record and author abstract",
+      "evidence_consulted": "DataCite record and author abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         10,
         12,
@@ -18,7 +19,8 @@
       "bibliography_page": 63,
       "topic": "Hydrogen chain",
       "url": "https://api.datacite.org/dois/10.5281/zenodo.22134167",
-      "level": "DataCite record and author abstract",
+      "evidence_consulted": "DataCite record and author abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         10,
         12,
@@ -30,7 +32,8 @@
       "bibliography_page": 63,
       "topic": "Quantum Cybernesis",
       "url": "https://api.datacite.org/dois/10.5281/zenodo.22901503",
-      "level": "DataCite record and author abstract",
+      "evidence_consulted": "DataCite record and author abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         9,
         10,
@@ -42,7 +45,8 @@
       "bibliography_page": 63,
       "topic": "Financial risk",
       "url": "https://api.datacite.org/dois/10.5281/zenodo.22236207",
-      "level": "DataCite record and author abstract",
+      "evidence_consulted": "DataCite record and author abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         10,
         12,
@@ -54,7 +58,8 @@
       "bibliography_page": 63,
       "topic": "Minimax",
       "url": "https://doi.org/10.1007/BF01448847",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Independent derivation",
       "pages": []
     },
     {
@@ -62,7 +67,8 @@
       "bibliography_page": 63,
       "topic": "Theory of Games",
       "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000006415046",
-      "level": "National Diet Library catalog",
+      "evidence_consulted": "National Diet Library catalog",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -70,7 +76,8 @@
       "bibliography_page": 63,
       "topic": "Nash equilibrium",
       "url": "https://doi.org/10.1073/pnas.36.1.48",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -78,7 +85,8 @@
       "bibliography_page": 63,
       "topic": "Correlation",
       "url": "https://doi.org/10.1016/0304-4068(74)90037-8",
-      "level": "Crossref and Elsevier metadata plus retrospective abstract",
+      "evidence_consulted": "Crossref and Elsevier metadata plus retrospective abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22
       ]
@@ -88,7 +96,8 @@
       "bibliography_page": 63,
       "topic": "Shapley value",
       "url": "https://doi.org/10.1515/9781400881970-018",
-      "level": "Crossref metadata and publisher opening excerpt",
+      "evidence_consulted": "Crossref metadata and publisher opening excerpt",
+      "confidence": "Independent derivation",
       "pages": []
     },
     {
@@ -96,7 +105,8 @@
       "bibliography_page": 63,
       "topic": "Stochastic games",
       "url": "https://bpb-us-w2.wpmucdn.com/sites.umassd.edu/dist/1/1807/files/2026/02/Stochastic-games-Shapley.pdf#page=3",
-      "level": "Crossref and original Theorem 1",
+      "evidence_consulted": "Crossref and original Theorem 1",
+      "confidence": "Source text",
       "pages": [
         41
       ]
@@ -106,7 +116,8 @@
       "bibliography_page": 63,
       "topic": "Welfare",
       "url": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/economicsofwelfa00pigouoft",
-      "level": "National Digital Library catalog",
+      "evidence_consulted": "National Digital Library catalog",
+      "confidence": "Identity only",
       "pages": [
         22
       ]
@@ -116,7 +127,8 @@
       "bibliography_page": 63,
       "topic": "Transportation",
       "url": "https://cowles.yale.edu/sites/default/files/2022-08/r1964-67.pdf#page=58",
-      "level": "Yale Cowles publication list and synopsis",
+      "evidence_consulted": "Yale Cowles publication list and synopsis",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22
       ]
@@ -126,7 +138,8 @@
       "bibliography_page": 63,
       "topic": "Braess",
       "url": "https://doi.org/10.1007/BF01918335",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -134,7 +147,8 @@
       "bibliography_page": 63,
       "topic": "Worst-case equilibria",
       "url": "https://doi.org/10.1007/3-540-49116-3_38",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -142,7 +156,8 @@
       "bibliography_page": 63,
       "topic": "Selfish routing",
       "url": "https://doi.org/10.1145/506147.506153",
-      "level": "Crossref metadata and article abstract",
+      "evidence_consulted": "Crossref metadata and article abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22
       ]
@@ -152,7 +167,8 @@
       "bibliography_page": 63,
       "topic": "Congestion",
       "url": "https://doi.org/10.1007/BF01737559",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -160,7 +176,8 @@
       "bibliography_page": 63,
       "topic": "Potential games",
       "url": "https://doi.org/10.1006/game.1996.0044",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -168,7 +185,8 @@
       "bibliography_page": 63,
       "topic": "Stable matching",
       "url": "https://esp.mit.edu/download/4ce4c7f2-a91e-40b5-bda9-abbc2fb96729/M16662_Gale-CollegeAdmissionsStability-1962.pdf",
-      "level": "Original article, Theorems 1 and 2 and discussion",
+      "evidence_consulted": "Original article, Theorems 1 and 2 and discussion",
+      "confidence": "Source text",
       "pages": []
     },
     {
@@ -176,7 +194,8 @@
       "bibliography_page": 63,
       "topic": "Auctions",
       "url": "https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2017/08/vickrey_1961.pdf#page=14",
-      "level": "Crossref and article scan pp. 20–21 via OCR",
+      "evidence_consulted": "Crossref and article scan pp. 20–21 via OCR",
+      "confidence": "Source text",
       "pages": [
         37
       ]
@@ -186,7 +205,8 @@
       "bibliography_page": 63,
       "topic": "Animal conflict",
       "url": "https://doi.org/10.1038/246015a0",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Independent derivation",
       "pages": []
     },
     {
@@ -194,7 +214,8 @@
       "bibliography_page": 63,
       "topic": "Global games",
       "url": "https://ideas.repec.org/a/ecm/emetrp/v61y1993i5p989-1018.html",
-      "level": "Crossref metadata and indexed abstract",
+      "evidence_consulted": "Crossref metadata and indexed abstract",
+      "confidence": "Abstract or excerpt",
       "pages": []
     },
     {
@@ -202,7 +223,8 @@
       "bibliography_page": 63,
       "topic": "Signaling",
       "url": "https://doi.org/10.2307/1882010",
-      "level": "Crossref metadata",
+      "evidence_consulted": "Crossref metadata",
+      "confidence": "Identity only",
       "pages": []
     },
     {
@@ -210,7 +232,8 @@
       "bibliography_page": 63,
       "topic": "Bargaining",
       "url": "https://jmvidal.cse.sc.edu/lib/rubinstein82a.html",
-      "level": "Crossref, RePEc and university abstract reproduction",
+      "evidence_consulted": "Crossref, RePEc and university abstract reproduction",
+      "confidence": "Abstract or excerpt",
       "pages": [
         40
       ]
@@ -220,7 +243,8 @@
       "bibliography_page": 64,
       "topic": "Bandits",
       "url": "https://academic.oup.com/jrsssb/article/41/2/148/7027626",
-      "level": "Oxford publisher summary and adjacent discussion metadata",
+      "evidence_consulted": "Oxford publisher summary and adjacent discussion metadata",
+      "confidence": "Abstract or excerpt",
       "pages": [
         41
       ]
@@ -230,7 +254,8 @@
       "bibliography_page": 64,
       "topic": "Voting",
       "url": "https://www.eecs.harvard.edu/cs286r/courses/fall11/papers/Gibbard73.pdf#page=2",
-      "level": "Crossref and original opening statement p. 587",
+      "evidence_consulted": "Crossref and original opening statement p. 587",
+      "confidence": "Source text",
       "pages": []
     },
     {
@@ -238,7 +263,8 @@
       "bibliography_page": 64,
       "topic": "CHSH",
       "url": "https://doi.org/10.1103/PhysRevLett.23.880",
-      "level": "Crossref and APS abstract excerpt",
+      "evidence_consulted": "Crossref and APS abstract excerpt",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22,
         27
@@ -249,7 +275,8 @@
       "bibliography_page": 64,
       "topic": "Tsirelson bound",
       "url": "https://link.springer.com/article/10.1007/BF00417500",
-      "level": "Publisher abstract and metadata",
+      "evidence_consulted": "Publisher abstract and metadata",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22,
         27
@@ -260,7 +287,8 @@
       "bibliography_page": 64,
       "topic": "GHZ",
       "url": "https://doi.org/10.1007/978-94-017-0849-4_10",
-      "level": "Crossref chapter, Springer book and author abstract",
+      "evidence_consulted": "Crossref chapter, Springer book and author abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22,
         27
@@ -271,7 +299,8 @@
       "bibliography_page": 64,
       "topic": "Quantum strategies",
       "url": "https://arxiv.org/abs/quant-ph/9806088",
-      "level": "Author abstract and Crossref",
+      "evidence_consulted": "Author abstract and Crossref",
+      "confidence": "Abstract or excerpt",
       "pages": [
         22,
         27
@@ -282,7 +311,8 @@
       "bibliography_page": 64,
       "topic": "Nonlocal strategies",
       "url": "https://arxiv.org/pdf/quant-ph/0404076",
-      "level": "Author PDF passages and Crossref",
+      "evidence_consulted": "Author PDF passages and Crossref",
+      "confidence": "Source text",
       "pages": [
         6,
         22,
@@ -295,7 +325,8 @@
       "bibliography_page": 64,
       "topic": "Chess journalism",
       "url": "https://thecurrency.news/articles/240650/ai-has-cracked-the-most-diabolical-problems-in-math-why-cant-it-solve-chess/",
-      "level": "Syndicated headline, byline and excerpt",
+      "evidence_consulted": "Syndicated headline, byline and excerpt",
+      "confidence": "Abstract or excerpt",
       "pages": [
         3
       ]
@@ -305,7 +336,8 @@
       "bibliography_page": 64,
       "topic": "Deep Blue",
       "url": "https://www.ibm.com/history/deep-blue",
-      "level": "First-party historical passage",
+      "evidence_consulted": "First-party historical passage",
+      "confidence": "Source text",
       "pages": [
         2
       ]
@@ -315,7 +347,8 @@
       "bibliography_page": 64,
       "topic": "Chess editorial",
       "url": "https://doi.org/10.1177/13896911251320705",
-      "level": "Crossref metadata and EBSCO abstract",
+      "evidence_consulted": "Crossref metadata and EBSCO abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         14
       ]
@@ -325,7 +358,8 @@
       "bibliography_page": 64,
       "topic": "MIT notes",
       "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_yildiz-lecture-notes.pdf",
-      "level": "Embedded link opened, title page and text checked",
+      "evidence_consulted": "Embedded link opened, title page and text checked",
+      "confidence": "Source text",
       "pages": [
         6,
         32
@@ -336,7 +370,8 @@
       "bibliography_page": 64,
       "topic": "Public goods",
       "url": "https://doi.org/10.1515/9780691213255-004",
-      "level": "Crossref chapter and Caltech author record",
+      "evidence_consulted": "Crossref chapter and Caltech author record",
+      "confidence": "Identity only",
       "pages": [
         21
       ]
@@ -346,7 +381,8 @@
       "bibliography_page": 64,
       "topic": "Mermin game",
       "url": "https://www.rintonpress.com/xqic5/qic-5-7/538-550.pdf",
-      "level": "Publisher first page and author PDF passages",
+      "evidence_consulted": "Publisher first page and author PDF passages",
+      "confidence": "Source text",
       "pages": [
         29
       ]
@@ -356,7 +392,8 @@
       "bibliography_page": 64,
       "topic": "Limit hold’em",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25574016/",
-      "level": "PubMed abstract",
+      "evidence_consulted": "PubMed abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         14
       ]
@@ -366,7 +403,8 @@
       "bibliography_page": 64,
       "topic": "Checkers",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17641166/",
-      "level": "PubMed abstract",
+      "evidence_consulted": "PubMed abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         5,
         14,
@@ -379,7 +417,8 @@
       "bibliography_page": 64,
       "topic": "Diplomacy",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36413172/",
-      "level": "PubMed abstract",
+      "evidence_consulted": "PubMed abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         52
       ]
@@ -389,7 +428,8 @@
       "bibliography_page": 64,
       "topic": "Student of Games",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37967182/",
-      "level": "PubMed abstract",
+      "evidence_consulted": "PubMed abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         52
       ]
@@ -399,7 +439,8 @@
       "bibliography_page": 64,
       "topic": "Algorithm discovery",
       "url": "https://arxiv.org/abs/2602.16928v3",
-      "level": "Author abstract and history",
+      "evidence_consulted": "Author abstract and history",
+      "confidence": "Abstract or excerpt",
       "pages": []
     },
     {
@@ -407,7 +448,8 @@
       "bibliography_page": 64,
       "topic": "Schedules",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38784/42746",
-      "level": "Proceedings abstract and Crossref",
+      "evidence_consulted": "Proceedings abstract and Crossref",
+      "confidence": "Abstract or excerpt",
       "pages": []
     },
     {
@@ -415,7 +457,8 @@
       "bibliography_page": 64,
       "topic": "CoopEval",
       "url": "https://proceedings.mlr.press/v306/tewolde26a.html",
-      "level": "Proceedings abstract and metadata",
+      "evidence_consulted": "Proceedings abstract and metadata",
+      "confidence": "Abstract or excerpt",
       "pages": [
         24,
         52
@@ -426,7 +469,8 @@
       "bibliography_page": 64,
       "topic": "Self-interest",
       "url": "https://www.ijcai.org/proceedings/2025/0033.pdf",
-      "level": "Proceedings abstract and paper passages",
+      "evidence_consulted": "Proceedings abstract and paper passages",
+      "confidence": "Source text",
       "pages": [
         22
       ]
@@ -436,7 +480,8 @@
       "bibliography_page": 64,
       "topic": "Auction design",
       "url": "https://arxiv.org/abs/2602.09455v2",
-      "level": "Author abstracts and revision history",
+      "evidence_consulted": "Author abstracts and revision history",
+      "confidence": "Abstract or excerpt",
       "pages": [
         52
       ]
@@ -446,7 +491,8 @@
       "bibliography_page": 64,
       "topic": "TMGBench",
       "url": "https://arxiv.org/abs/2410.10479v2",
-      "level": "Author records v1 and v2",
+      "evidence_consulted": "Author records v1 and v2",
+      "confidence": "Abstract or excerpt",
       "pages": []
     },
     {
@@ -454,7 +500,8 @@
       "bibliography_page": 65,
       "topic": "Concordia",
       "url": "https://papers.nips.cc/paper_files/paper/2025/hash/d0251bbbc0288f241b878775ba1735dc-Abstract-Datasets_and_Benchmarks_Track.html",
-      "level": "Proceedings entry and arXiv abstract",
+      "evidence_consulted": "Proceedings entry and arXiv abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         24,
         52
@@ -465,7 +512,8 @@
       "bibliography_page": 65,
       "topic": "Multiple access",
       "url": "https://journals.aps.org/pra/abstract/10.1103/b4q8-bzcq",
-      "level": "APS abstract and Crossref record",
+      "evidence_consulted": "APS abstract and Crossref record",
+      "confidence": "Abstract or excerpt",
       "pages": [
         27
       ]
@@ -475,7 +523,8 @@
       "bibliography_page": 65,
       "topic": "One-bit communication",
       "url": "https://www.nature.com/articles/s41534-024-00874-1",
-      "level": "Publisher article passage and Crossref metadata",
+      "evidence_consulted": "Publisher article passage and Crossref metadata",
+      "confidence": "Source text",
       "pages": [
         27
       ]
@@ -485,7 +534,8 @@
       "bibliography_page": 65,
       "topic": "MuZero",
       "url": "https://www.nature.com/articles/s41586-020-03051-4",
-      "level": "Nature abstract and Crossref metadata",
+      "evidence_consulted": "Nature abstract and Crossref metadata",
+      "confidence": "Abstract or excerpt",
       "pages": [
         10
       ]
@@ -495,7 +545,8 @@
       "bibliography_page": 65,
       "topic": "AlphaEvolve",
       "url": "https://arxiv.org/abs/2506.13131",
-      "level": "Author preprint abstract",
+      "evidence_consulted": "Author preprint abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         10
       ]
@@ -505,7 +556,8 @@
       "bibliography_page": 65,
       "topic": "Dream-RSI",
       "url": "https://arxiv.org/abs/2609.14858",
-      "level": "Author preprint abstract",
+      "evidence_consulted": "Author preprint abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         10
       ]
@@ -515,7 +567,8 @@
       "bibliography_page": 65,
       "topic": "CFR",
       "url": "https://proceedings.neurips.cc/paper/2007/file/08d98638c6fcd194a4b1e6992063e944-Paper.pdf",
-      "level": "Original proceedings PDF, Theorems 2–4",
+      "evidence_consulted": "Original proceedings PDF, Theorems 2–4",
+      "confidence": "Source text",
       "pages": [
         6,
         35,
@@ -528,7 +581,8 @@
       "bibliography_page": 65,
       "topic": "Implementation",
       "url": "https://doi.org/10.1111/1467-937X.00076",
-      "level": "Publisher abstract excerpt and Crossref metadata",
+      "evidence_consulted": "Publisher abstract excerpt and Crossref metadata",
+      "confidence": "Abstract or excerpt",
       "pages": [
         48,
         62
@@ -539,7 +593,8 @@
       "bibliography_page": 65,
       "topic": "Sequential equilibrium",
       "url": "https://www.gsb.stanford.edu/faculty-research/publications/sequential-equilibrium",
-      "level": "Author institution abstract and publication record",
+      "evidence_consulted": "Author institution abstract and publication record",
+      "confidence": "Abstract or excerpt",
       "pages": [
         35,
         61
@@ -550,7 +605,8 @@
       "bibliography_page": 65,
       "topic": "Poker",
       "url": "https://doi.org/10.1515/9781400881727-010",
-      "level": "Crossref chapter metadata and JSTOR volume contents",
+      "evidence_consulted": "Crossref chapter metadata and JSTOR volume contents",
+      "confidence": "Independent derivation",
       "pages": [
         34,
         52
@@ -561,7 +617,8 @@
       "bibliography_page": 65,
       "topic": "Chess census",
       "url": "https://github.com/tromp/ChessPositionRanking",
-      "level": "Primary repository results section",
+      "evidence_consulted": "Primary repository results section",
+      "confidence": "Source text",
       "pages": [
         5,
         14
@@ -572,7 +629,8 @@
       "bibliography_page": 65,
       "topic": "TOP500",
       "url": "https://www.top500.org/news/lineshine-debuts-no-1-top500-enters-new-global-exascale-era/",
-      "level": "TOP500 announcement passage",
+      "evidence_consulted": "TOP500 announcement passage",
+      "confidence": "Source text",
       "pages": [
         5,
         14
@@ -583,7 +641,8 @@
       "bibliography_page": 65,
       "topic": "Solution levels",
       "url": "https://cris.maastrichtuniversity.nl/files/588458/guid-36b5cf0a-cf06-4602-afdb-1af04d65c23b-ASSET1.0.pdf#page=25",
-      "level": "Original thesis definitions preceding §1.6 and DOI metadata",
+      "evidence_consulted": "Original thesis definitions preceding §1.6 and DOI metadata",
+      "confidence": "Source text",
       "pages": [
         5
       ]
@@ -593,7 +652,8 @@
       "bibliography_page": 65,
       "topic": "Stockfish",
       "url": "https://official-stockfish.github.io/docs/stockfish-wiki/Stockfish-FAQ.html",
-      "level": "Official FAQ live text",
+      "evidence_consulted": "Official FAQ live text",
+      "confidence": "Source text",
       "pages": [
         5
       ]
@@ -603,7 +663,8 @@
       "bibliography_page": 65,
       "topic": "Generalized chess",
       "url": "https://www.sciencedirect.com/science/article/pii/0097316581900169",
-      "level": "Publisher abstract and Crossref metadata",
+      "evidence_consulted": "Publisher abstract and Crossref metadata",
+      "confidence": "Abstract or excerpt",
       "pages": [
         5,
         8
@@ -614,7 +675,8 @@
       "bibliography_page": 65,
       "topic": "Chess programming",
       "url": "https://vision.unipv.it/IA1/ProgrammingaComputerforPlayingChess.pdf",
-      "level": "Archived article passage and Crossref metadata",
+      "evidence_consulted": "Archived article passage and Crossref metadata",
+      "confidence": "Source text",
       "pages": [
         14
       ]
@@ -624,7 +686,8 @@
       "bibliography_page": 65,
       "topic": "Nash complexity",
       "url": "https://doi.org/10.1137/070699652",
-      "level": "Crossref journal abstract and author manuscript abstract",
+      "evidence_consulted": "Crossref journal abstract and author manuscript abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         8
       ]
@@ -634,7 +697,8 @@
       "bibliography_page": 65,
       "topic": "PLS",
       "url": "https://www.math.uwaterloo.ca/~cswamy/courses/co759/agt-material/fabrikantpt-plsstoc.pdf",
-      "level": "Proceedings text, Theorems 2–4 and DOI metadata",
+      "evidence_consulted": "Proceedings text, Theorems 2–4 and DOI metadata",
+      "confidence": "Source text",
       "pages": [
         8
       ]
@@ -644,7 +708,8 @@
       "bibliography_page": 65,
       "topic": "MDPs",
       "url": "https://doi.org/10.1287/moor.12.3.441",
-      "level": "Crossref journal abstract and MIT-hosted abstract",
+      "evidence_consulted": "Crossref journal abstract and MIT-hosted abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         8
       ]
@@ -654,7 +719,8 @@
       "bibliography_page": 65,
       "topic": "Decentralized control",
       "url": "https://cics.umass.edu/~immerman/pub/bgiz.pdf",
-      "level": "Author manuscript §§3–4, theorem 1 and conclusion plus Crossref metadata",
+      "evidence_consulted": "Author manuscript §§3–4, theorem 1 and conclusion plus Crossref metadata",
+      "confidence": "Source text",
       "pages": [
         8
       ]
@@ -664,7 +730,8 @@
       "bibliography_page": 65,
       "topic": "MIP*=RE",
       "url": "https://arxiv.org/abs/2001.04383",
-      "level": "Preprint abstract and Crossref journal abstract",
+      "evidence_consulted": "Preprint abstract and Crossref journal abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         8,
         27
@@ -675,7 +742,8 @@
       "bibliography_page": 65,
       "topic": "Clay claims",
       "url": "https://api.datacite.org/dois/10.5281/zenodo.22179463",
-      "level": "DataCite record and author abstract",
+      "evidence_consulted": "DataCite record and author abstract",
+      "confidence": "Abstract or excerpt",
       "pages": [
         56
       ]
@@ -685,7 +753,8 @@
       "bibliography_page": 65,
       "topic": "DQE",
       "url": "-",
-      "level": "Unpublished, no inspectable match in title search",
+      "evidence_consulted": "Unpublished, no inspectable match in title search",
+      "confidence": "Access limits",
       "pages": [
         12,
         12,

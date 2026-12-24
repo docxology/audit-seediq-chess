@@ -1,5 +1,8 @@
 """Local integrity test. Poppler required. Does not verify source truth or network availability."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 import sys
 import hashlib
 import json

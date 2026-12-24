@@ -1,5 +1,8 @@
 """Independent finite tests of Game Over v1.0, including explicitly altered assumptions."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from fractions import Fraction as F
 from itertools import permutations, product
 

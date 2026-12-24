@@ -2,6 +2,9 @@
 Use PYTHONPATH pointing at the pinned project's src directory.
 """
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from gnn_chess.oracle.board import (
     to_fen,
     from_fen,

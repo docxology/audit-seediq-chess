@@ -5,6 +5,9 @@ move, reject a position with Black already in check. This is a placement
 census, not a reachability proof, distance-to-mate computation, or tablebase.
 """
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from itertools import permutations
 
 SQUARES = tuple(range(64))
