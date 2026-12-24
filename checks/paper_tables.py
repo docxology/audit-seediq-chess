@@ -1,5 +1,8 @@
 """Exact checks for pp. 19–20, 24–25, 53, 58 and 60–61. X maximizes outcome and delays a forced loss."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from fractions import Fraction as F
 from functools import lru_cache
 

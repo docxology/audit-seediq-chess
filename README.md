@@ -37,3 +37,7 @@ PYTHONPATH=/path/to/src python3 -B checks/oracle_scope.py
 ```
 
 A passing check concerns the specified input and assertion. For corrections, identify the note number, edition, page and evidence that changes the reading. Please omit confidential material.
+
+## License
+
+The notes and documentation in this repository are licensed under CC BY 4.0, and the scripts in `checks/` are licensed under the MIT License; see [LICENSE](LICENSE). The third-party *Game Over* v1.0 PDF is all rights reserved and is not covered by these licenses.

@@ -12,6 +12,8 @@
 
 ## How to read the confidence levels
 
+Each row of the [citation register](references.md) and each entry in [callouts.json](callouts.json) carries one label from this list. The register's "Evidence consulted" column and the JSON `evidence_consulted` field describe the material read; `confidence` records how far that material was checked.
+
 - **Identity only.** Catalog or Crossref metadata supports existence and indexed fields. It does not verify everything claimed about that publication. A mismatch in edition or pagination can have benign explanations.
 - **Abstract or excerpt.** Findings are bounded by the material read. For example, the newspaper item was available via syndication. No conclusion relies on an unseen passage or original publication minute.
 - **Source text.** The inspected passage can support a theorem within its hypotheses. The result does not transfer automatically to a new workload. Author–year pointers on p. 8 were resolved by author names, year and topic.
@@ -34,4 +36,4 @@
 
 The [integrity checker](../checks/trace_review.py) extracts the supplied PDF locally with Poppler, checks its SHA-256, reconstructs the numbered groups and checks the six specified author–year mappings against the stored index. It also checks page and issue coverage. The arithmetic and external source checks are separate. No scripted presence check establishes that a citation entails a claim.
 
-The [JSON index](callouts.json) stores each occurrence as a triple of printed page, citation form and expanded reference numbers. Repeated mentions on the same page are intentional. The human-readable register deduplicates page numbers. No external site is needed to rerun the internal consistency checks. External editions may change independently of this snapshot.
+The [JSON index](callouts.json) stores each occurrence as a triple of printed page, citation form and expanded reference numbers. Repeated mentions on the same page are intentional. The human-readable register deduplicates page numbers. The register's question and confidence labels for each reference correspond to `evidence_consulted` and `confidence` in the JSON entries. No external site is needed to rerun the internal consistency checks. External editions may change independently of this snapshot.

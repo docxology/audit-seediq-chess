@@ -1,5 +1,8 @@
 """Run against the models directory from the Active_Chessference paper-v1 archive."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from collections import Counter
 from pathlib import Path
 import json

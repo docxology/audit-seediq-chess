@@ -1,5 +1,8 @@
 """Verify v1.0 locally without uploading a paper or printing its text."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 import argparse
 import hashlib
 import json

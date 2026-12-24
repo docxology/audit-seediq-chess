@@ -1,5 +1,8 @@
 """Exact pure-equilibrium counterexample using ten indivisible route users."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from fractions import Fraction
 from itertools import product
 

@@ -1,5 +1,8 @@
 """Independent exact checks of Game Over v1.0, pp. 21, 31 and Table E4."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from fractions import Fraction
 from math import gcd, lcm
 

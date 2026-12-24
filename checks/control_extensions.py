@@ -1,5 +1,8 @@
 """Exact independent scope checks for Game Over v1.0. Run with assertions enabled."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
 from itertools import permutations, product
 from fractions import Fraction as F
 

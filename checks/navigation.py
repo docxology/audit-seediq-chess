@@ -1,9 +1,25 @@
 """Check the numbered inventory and local Markdown links without network access."""
 
+if not __debug__:
+    raise SystemExit("Run with assertions enabled.")
+
+import json
 import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
+confidence_levels = {
+    "Identity only",
+    "Abstract or excerpt",
+    "Source text",
+    "Independent derivation",
+    "Access limits",
+}
+callouts = json.loads((root / "review/callouts.json").read_text())
+for entry in callouts["entries"]:
+    assert entry["evidence_consulted"]
+    assert entry["confidence"] in confidence_levels
+assert "| Confidence |" in (root / "review/references.md").read_text()
 index = (root / "issues/README.md").read_text()
 pages = (root / "review/pages.md").read_text()
 notes = sorted((root / "issues").glob("[0-9]*.md"))
