@@ -10,6 +10,11 @@ import struct
 import sys
 import hashlib
 
+if len(sys.argv) != 2:
+    raise SystemExit(
+        "Usage: python3 material_regions.py PATH_TO_CHESSFERENCE_MODELS_DIR"
+    )
+
 digests = {
     "endgame_kpk_m2": "02b4ce8252876490a82cd6b19ab3766173eecd0f559b7ad7756f0decb5e4482d",
     "endgame_kqk_m4": "2da3549cd025c9344d1eb078d289e9417a82fb3064585fa97d4b6f8f49b86cdf",

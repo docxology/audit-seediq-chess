@@ -19,7 +19,31 @@ callouts = json.loads((root / "review/callouts.json").read_text())
 for entry in callouts["entries"]:
     assert entry["evidence_consulted"]
     assert entry["confidence"] in confidence_levels
-assert "| Confidence |" in (root / "review/references.md").read_text()
+references = (root / "review/references.md").read_text()
+assert "| Confidence |" in references
+reference_rows = {}
+for line in references.splitlines():
+    match = re.match(r"^\| \[?(\d+) · ", line)
+    if not match:
+        continue
+    cells = [cell.strip() for cell in line.strip("|").split("|")]
+    assert len(cells) == 6, line
+    number = int(match.group(1))
+    assert number not in reference_rows, f"Duplicate reference row {number}"
+    pages = [] if cells[1] == "—" else sorted({int(p) for p in cells[1].split(",")})
+    reference_rows[number] = (pages, cells[2], cells[3])
+assert sorted(reference_rows) == list(range(1, 70)), "Reference rows must cover 1-69"
+for entry in callouts["entries"]:
+    pages, evidence, confidence = reference_rows[entry["number"]]
+    assert pages == sorted(set(entry["pages"])), (
+        f"Body pages mismatch for reference {entry['number']}"
+    )
+    assert evidence == entry["evidence_consulted"], (
+        f"Evidence consulted mismatch for reference {entry['number']}"
+    )
+    assert confidence == entry["confidence"], (
+        f"Confidence mismatch for reference {entry['number']}"
+    )
 index = (root / "issues/README.md").read_text()
 pages = (root / "review/pages.md").read_text()
 notes = sorted((root / "issues").glob("[0-9]*.md"))
