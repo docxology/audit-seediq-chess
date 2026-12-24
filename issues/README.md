@@ -2,7 +2,7 @@
 
 The numbers are stable identifiers. Each entry records a passage, a calculation or interpretation, and a question or scope note. The order carries no ranking.
 
-[Page guide](../review/pages.md) · [Reference register](../review/references.md) · [Review method](../audit-method.md)
+[Page guide](../review/pages.md) · [Reference register](../review/references.md) · [Review method](../audit-method.md) · [Verification status](status.md)
 
 - [001 · Scope of the v1.0 review and proprietary boundary](001.md)
 - [002 · Two bounds for the reported opening draw](002.md)
