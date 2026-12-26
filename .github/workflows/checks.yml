@@ -38,5 +38,7 @@ jobs:
           python scripts/check_manuscript.py --root . --check-render
       - name: API documentation current
         run: python scripts/build_api_docs.py --root . --source checks --check
+      - name: Remove generated render output before repository link checks
+        run: rm -rf output/manuscript
       - name: Standard surface tests
         run: python -m pytest tests/ -q
