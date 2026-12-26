@@ -1,0 +1,41 @@
+paper:
+  title: "Reading notes on *Game Over* v1.0"
+  subtitle: "Independent checks, worked examples, and public-record dates for the Zenodo v1.0 edition"
+  version: "0.1.0"
+  date: "2026-12-26"
+
+authors:
+  - name: "Daniel Ari Friedman"
+    orcid: "0000-0001-6232-9096"
+    affiliation: "Active Inference Institute"
+
+publication:
+  release_status: "unpublished notes"
+  repository_url: "https://github.com/docxology/audit-seediq-chess"
+  source_record: "https://zenodo.org/records/25309463"
+  license: "CC-BY-4.0 (notes and documentation); MIT (checks/)"
+  year: "2026"
+
+keywords:
+  - reading notes
+  - reproducibility
+  - worked examples
+  - citation audit
+  - chess
+
+metadata:
+  language: "en"
+  license: "CC-BY-4.0 (notes and documentation); MIT (checks/)"
+
+manuscript_dir: "docs/manuscript"
+
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
+
+# Canonical ordered manuscript sections (docxology public-repository standard).
+files: ["00_abstract.md", "01_introduction.md", "02_methods.md", "03_results.md", "04_discussion.md", "99_references.md"]

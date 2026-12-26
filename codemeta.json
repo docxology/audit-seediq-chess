@@ -1,0 +1,18 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "audit-seediq-chess",
+  "description": "Independent reading notes, worked checks, and public-record dates for the Zenodo v1.0 edition of Game Over",
+  "version": "0.1.0",
+  "license": "https://spdx.org/licenses/CC-BY-4.0",
+  "codeRepository": "https://github.com/docxology/audit-seediq-chess",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Daniel Ari",
+      "familyName": "Friedman"
+    }
+  ],
+  "dateCreated": "2026-12-26",
+  "dateModified": "2026-12-26"
+}
