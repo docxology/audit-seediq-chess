@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit-seediq-chess"
+version = "0.1.0"
+description = "Independent reading notes, worked checks, and public-record dates for the Zenodo v1.0 edition of Game Over"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "CC-BY-4.0 (notes and documentation); MIT (checks/)" }
+authors = [
+  { name = "Daniel Ari Friedman", email = "daniel@activeinference.institute" },
+]
+keywords = ["reading notes", "reproducibility", "worked examples", "citation audit", "chess"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyyaml>=6.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
