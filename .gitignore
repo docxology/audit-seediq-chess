@@ -1,5 +1,7 @@
 *.pdf
 *.PDF
+# Allow only the generated PDF of the repository notes.
+!/output/pdf/audit-seediq-chess_combined.pdf
 *.sidecar
 *.zip
 __pycache__/
