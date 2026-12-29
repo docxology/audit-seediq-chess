@@ -47,7 +47,7 @@ def test_required_standard_documents_exist() -> None:
 
 def test_manuscript_config_lists_existing_token_free_sections() -> None:
     config = yaml.safe_load((ROOT / "docs/manuscript/config.yaml").read_text(encoding="utf-8"))
-    assert config["paper"]["version"] == "0.1.0"
+    assert config["paper"]["version"] == "2026.12.29"
     assert config["authors"]
     assert isinstance(config["publication"], dict) and config["publication"]
     files = config["files"]

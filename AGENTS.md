@@ -7,7 +7,7 @@ Working rules for human and AI contributors.
   cited v1.0 edition and specified check.
 - Follow [docs/repository-standard.md](docs/repository-standard.md); keep
   `docs/`, `docs/manuscript/`, `docs/api/`, tests, CI, and version metadata in sync.
-- Keep versions consistent at `0.1.0` across `pyproject.toml`, `CITATION.cff`,
+- Keep versions consistent at `2026.12.29` across `pyproject.toml`, `CITATION.cff`,
   and `CHANGELOG.md`, verified by `scripts/check_versioning.py`.
 - Require Python assertions enabled (`python3`, never `-O`) for checks; default
   checks must remain offline and must not require the third-party PDF.
