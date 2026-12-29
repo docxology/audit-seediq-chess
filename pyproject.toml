@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "audit-seediq-chess"
-version = "0.1.0"
+version = "2026.12.29"
 description = "Independent reading notes, worked checks, and public-record dates for the Zenodo v1.0 edition of Game Over"
 readme = "README.md"
 requires-python = ">=3.11"
